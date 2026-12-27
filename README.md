@@ -1,5 +1,9 @@
 # Sagara Tenang Odds
 
+[![make.fun](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/Monksohandshome/sagara-tenang-odds/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/Monksohandshome/sagara-tenang-odds/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01)
+
 Live prediction-market bot for make.fun's `predicted-predictions-week-01`
 (Witnessed Ghost League) on predicted.gg paper markets. Ranked by annualized
 MPPM (gamma = 10) over the race window's UTC-day splits, so the book is built
